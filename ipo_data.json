@@ -13,7 +13,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "우리투자제1호스팩",
@@ -26,7 +26,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09 [SPAC]"
+      "note": "피너츠 자동 수집 2026-12-10 [SPAC]"
     },
     {
       "name": "인터엑스",
@@ -42,7 +42,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "다비오",
@@ -57,52 +57,22 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "데스틴파워",
-      "issuePrice": 11000,
+      "issuePrice": 6000,
       "expectedPrice": 0,
       "subStart": "2026-12-11",
       "subEnd": "2026-12-14",
-      "listDate": "",
+      "listDate": "2026-12-22",
       "lead": [
         "한국"
       ],
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
-    },
-    {
-      "name": "엠디에스코리아",
-      "issuePrice": 11500,
-      "expectedPrice": 0,
-      "subStart": "2026-12-14",
-      "subEnd": "2026-12-15",
-      "listDate": "",
-      "lead": [
-        "미래에셋"
-      ],
-      "minQty": 10,
-      "depositRate": 50,
-      "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
-    },
-    {
-      "name": "케이티이",
-      "issuePrice": 23000,
-      "expectedPrice": 0,
-      "subStart": "2026-12-14",
-      "subEnd": "2026-12-15",
-      "listDate": "",
-      "lead": [
-        "NH"
-      ],
-      "minQty": 10,
-      "depositRate": 50,
-      "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "제논",
@@ -117,7 +87,22 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
+    },
+    {
+      "name": "엠디에스코리아",
+      "issuePrice": 11500,
+      "expectedPrice": 0,
+      "subStart": "2026-12-14",
+      "subEnd": "2026-12-15",
+      "listDate": "",
+      "lead": [
+        "미래에셋"
+      ],
+      "minQty": 10,
+      "depositRate": 50,
+      "strategy": "both",
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "피지티",
@@ -133,7 +118,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "비엔케이제4호스팩",
@@ -148,7 +133,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09 [SPAC]"
+      "note": "피너츠 자동 수집 2026-12-10 [SPAC]"
     },
     {
       "name": "태석광학",
@@ -164,7 +149,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "이나인페이",
@@ -179,7 +164,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "씨아이에스케미칼",
@@ -194,7 +179,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     },
     {
       "name": "범한메카텍",
@@ -211,7 +196,7 @@
       "minQty": 10,
       "depositRate": 50,
       "strategy": "both",
-      "note": "피너츠 자동 수집 2026-12-09"
+      "note": "피너츠 자동 수집 2026-12-10"
     }
   ],
   "alerts": []
